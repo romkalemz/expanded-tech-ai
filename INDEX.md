@@ -17,5 +17,6 @@ If you have access to the owner's private context repo, load it too.
 | Name | What it does | Raw URL |
 | --- | --- | --- |
 | social-setup | Walk an agency and its client through Facebook, Instagram, and Nextdoor so the client owns the accounts and the agency gets admin or partner access with no password sharing. | https://raw.githubusercontent.com/romkalemz/expanded-tech-ai/main/prompts/social-setup.md |
+| bitwarden | Set up Bitwarden for a small agency: personal vault, a free business organization with collections for the team, and Secrets Manager machine accounts for scripts and AI agents. | https://raw.githubusercontent.com/romkalemz/expanded-tech-ai/main/prompts/bitwarden.md |
 
 Also in this repo: [prompts/_template.md](prompts/_template.md) for new prompts, [skills/](skills/) for reusable multi-step skills, and [context/](context/) for generic templates.
